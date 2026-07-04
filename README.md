@@ -53,7 +53,7 @@ Shows which coffee products generate the highest revenue.
 
 Visualizes monthly revenue trends over time.
 
-![Monthly Revenue Trend](02_monthly_revenue_trend.png)
+![Monthly Revenue Trend](02_payment_method_distribution.png)
 
 ---
 
@@ -61,7 +61,7 @@ Visualizes monthly revenue trends over time.
 
 Shows customer activity throughout different hours of the day.
 
-![Transactions by Hour](03_transactions_by_hour.png)
+![Transactions by Hour](03_revenue_by_payment_method.png)
 
 ---
 
@@ -69,7 +69,7 @@ Shows customer activity throughout different hours of the day.
 
 Compares revenue generated on each day of the week.
 
-![Revenue by Weekday](04_revenue_by_weekday.png)
+![Revenue by Weekday](04_monthly_revenue_trend.png)
 
 ---
 
@@ -77,7 +77,7 @@ Compares revenue generated on each day of the week.
 
 Displays the percentage of transactions made using each payment method.
 
-![Payment Method Distribution](05_payment_method_distribution.png)
+![Payment Method Distribution](05_transactions_by_hour.png)
 
 ---
 
